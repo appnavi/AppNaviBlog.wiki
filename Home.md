@@ -4,5 +4,5 @@
 
 ## 目次
 
-* [技術概要](Overview)
+* [Hugo](Hugo)
 * [フォルダ構成](Folders)
