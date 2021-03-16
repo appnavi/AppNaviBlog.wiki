@@ -1,5 +1,6 @@
 # アプリNaviブログ
 
+- [Getting Started](Getting-Started)
 - [使用技術の概要](Overview)
   - [Hugoを使ったことがない人へ](For-Hugo-Beginner)
   - [Wowchemyテーマを使用したことがない人へ](For-Wowchemy-Beginner)
