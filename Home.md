@@ -8,4 +8,5 @@
   * [Hugoを使ったことがない人へ](For-Hugo-Beginner)
   * [Wowchemyテーマを使用したことがない人へ](For-Wowchemy-Beginner)
 * [サイト詳細](Repository-Details)
+  * [partials](Hugo-Partials)
 * [フォルダ構成](Folders)
