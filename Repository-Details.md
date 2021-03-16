@@ -9,10 +9,10 @@
 
 ### 目次
 
-- partials
-  - 関数
-    - university_current_year
-    - university_grade
-  - Widget
-    - fields
-    - members
+- [partials](Hugo-Partials)
+  - [関数](Hugo-Partials#関数)
+    - [university_current_year](Hugo-Partials#university_current_year)
+    - [university_grade](Hugo-Partials#university_grade)
+  - [Widget](Hugo-Partials#Widget)
+    - [fields](Hugo-Partials#fields)
+    - [members](Hugo-Partials#members)
