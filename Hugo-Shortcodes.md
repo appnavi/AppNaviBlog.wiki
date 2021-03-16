@@ -2,12 +2,6 @@
 
 ## 自作shortcodes
 
-### collapsable
-
-パス：`layouts\shortcodes\collapsable.html`
-
-[使い方](https://blog.opuappnavi.com/post/how-to-write-an-article/#%E6%8A%98%E3%82%8A%E3%81%9F%E3%81%9F%E3%81%BF)
-
 ### comment
 
 パス：`layouts\shortcodes\comment.html`
