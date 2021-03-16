@@ -34,7 +34,11 @@ Wowchemy独自仕様。通常Hugoでは一つのmarkdownファイルにつき一
 
 パス：`layouts\partials\widgets\fields.html`
 
-アプリNavi部員が触ったことある分野をアイコン＆テキストで一覧にしたもの。ARアイコンは[ここ](https://www.flaticon.com/free-icon/augmented-reality_2277283?term=augmented%20reality&page=1&position=58&page=1&position=58&related_id=2277283&origin=tag)から引用。それ以外は[Font Awesome](https://fontawesome.com/)のアイコン。
+アプリNavi部員が触ったことある分野をアイコン＆テキストで一覧にしたもの。
+
+`assets/media/icon-pack`下にあるアイコンは自作。
+ARアイコンは[ここ](https://www.flaticon.com/free-icon/augmented-reality_2277283?term=augmented%20reality&page=1&position=58&page=1&position=58&related_id=2277283&origin=tag)から引用。
+それ以外は[Font Awesome](https://fontawesome.com/)のアイコン。
 
 #### members
 
