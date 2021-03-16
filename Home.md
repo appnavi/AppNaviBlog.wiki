@@ -9,4 +9,5 @@
   * [Wowchemyテーマを使用したことがない人へ](For-Wowchemy-Beginner)
 * [サイト詳細](Repository-Details)
   * [partials](Hugo-Partials)
+  * [shortcodes](Hugo-Shortcodes)
 * [フォルダ構成](Folders)
