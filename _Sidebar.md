@@ -8,4 +8,8 @@
   - layouts
     - [partials](Hugo-Partials)
     - [shortcodes](Hugo-Shortcodes)
+  - [シェルスクリプト](Shell-Script)
+    - [update_wowchemy](Shell-Script#update_wowchemy)
+    - [view](Shell-Script#view)
+    - [build](Shell-Script#build)
 - [フォルダ構成](Folders)
