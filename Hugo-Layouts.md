@@ -1,13 +1,11 @@
-# サイト詳細
-
-## layouts
+# layouts
 
 以下の2種類がある
 
 - 自作〇〇
 - 改変○○：Wowchemyに存在する同名ファイルに変更を加えたもの。
 
-### 目次
+## 目次
 
 - [partials](Hugo-Partials)
   - [関数](Hugo-Partials#関数)
