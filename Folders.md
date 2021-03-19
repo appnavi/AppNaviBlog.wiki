@@ -3,6 +3,7 @@
 - [archetypes](Hugo-Archetypes)
 - [assets](Hugo-Assets)
 - [config](Hugo-Config)
+- [content](Hugo-Content)
 - [layouts](Hugo-Layouts)
   - [partials](Hugo-Layouts-Partials)
   - [shortcodes](Hugo-Layouts-Shortcodes)
