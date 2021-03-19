@@ -11,5 +11,6 @@
 - [フォルダ構成](Folders)
   - [archetypes](Hugo-Archetypes)
   - [assets](Hugo-Assets)
+  - [config](Hugo-Config)
   - [layouts](Hugo-Layouts)
   - [シェルスクリプト](Shell-Script)
