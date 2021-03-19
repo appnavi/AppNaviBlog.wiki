@@ -10,6 +10,7 @@
   - [Wowchemyテーマを使用したことがない人へ](For-Wowchemy-Beginner)
 - [フォルダ構成](Folders)
   - [archetypes](Hugo-Archetypes)
+  - [assets](Hugo-Assets)
   - [layouts](Hugo-Layouts)
     - [partials](Hugo-Partials)
     - [shortcodes](Hugo-Shortcodes)

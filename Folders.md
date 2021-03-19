@@ -1,6 +1,7 @@
 # フォルダ構成
 
 - [archetypes](Hugo-Archetypes)
+- [assets](Hugo-Assets)
 - [layouts](Hugo-Layouts)
   - [partials](Hugo-Partials)
   - [shortcodes](Hugo-Shortcodes)
