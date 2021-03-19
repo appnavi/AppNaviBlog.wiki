@@ -4,9 +4,15 @@
 - [assets](Hugo-Assets)
 - [config](Hugo-Config)
 - [content](Hugo-Content)
+- docs：ビルド結果の出力先
+- i18n
+  - ja：修正した日本語訳
 - [layouts](Hugo-Layouts)
   - [partials](Hugo-Layouts-Partials)
   - [shortcodes](Hugo-Layouts-Shortcodes)
+- resources：自動生成される。おそらくキャッシュ
+- static：ビルド時、中のファイルがそのまま出力先にコピーされる
+  - .nojekyll：GitHubPagesにデプロイする際に必要。これがないと、アンダースコアで始まるフォルダーが無視されアクセスできなくなる。
 - [シェルスクリプト](Shell-Script)
   - [update_wowchemy](Shell-Script#update_wowchemy)
   - [view](Shell-Script#view)
