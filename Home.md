@@ -9,6 +9,7 @@
   - [Hugoを使ったことがない人へ](For-Hugo-Beginner)
   - [Wowchemyテーマを使用したことがない人へ](For-Wowchemy-Beginner)
 - [フォルダ構成](Folders)
+  - [archetypes](Hugo-Archetypes)
   - [layouts](Hugo-Layouts)
     - [partials](Hugo-Partials)
     - [shortcodes](Hugo-Shortcodes)
