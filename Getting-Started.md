@@ -17,7 +17,7 @@
 bash view.sh
 ```
 
-# ビルド
+## ビルド
 
 ```sh
 bash build.sh
